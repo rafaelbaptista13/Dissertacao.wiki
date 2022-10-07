@@ -1,0 +1,11 @@
+## Semana 30/09/2022
+* Assinei o contrato com a proposta de dissertação "Computação móvel na aprendizagem de música: aplicação m-learning para a prática assistida de violino e viola d’arco"
+* Comecei a fazer um curso de Kotlin e Android Studio
+* Li o artigo "Current State and Future Directions of Technologies for Music Instrument Pedagogy"
+
+## Semana 07/10/2022
+* Avancei no curso de kotlin
+* Procurei artigos sobre aplicações móveis relacionadas aprendizagem de música. Esta pesquisa foi apenas analisando o título, o abstract e de uma forma muito breve o conteúdo do artigo.
+* Procurei aplicações/ferramentas já existentes aplicáveis à aprendizagem de violino e viola d'arco. Analisei as aplicações e retirei as principais funcionalidades presentes em cada uma.
+* Pesquisei sobre a ferramenta de prototipagem Figma, que irei utilizar para realizar protótipos da aplicação para validar a User Interface.
+* Apontei algumas ideias adicionais para a aplicação.
