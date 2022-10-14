@@ -4,8 +4,14 @@
 * Li o artigo "Current State and Future Directions of Technologies for Music Instrument Pedagogy"
 
 ## Semana 07/10/2022
-* Avancei no curso de kotlin
+* Avancei no curso de kotlin.
 * Procurei artigos sobre aplicações móveis relacionadas aprendizagem de música. Esta pesquisa foi apenas analisando o título, o abstract e de uma forma muito breve o conteúdo do artigo.
 * Procurei aplicações/ferramentas já existentes aplicáveis à aprendizagem de violino e viola d'arco. Analisei as aplicações e retirei as principais funcionalidades presentes em cada uma.
 * Pesquisei sobre a ferramenta de prototipagem Figma, que irei utilizar para realizar protótipos da aplicação para validar a User Interface.
 * Apontei algumas ideias adicionais para a aplicação.
+
+## Semana 14/10/2022
+* Concluí o curso de kotlin.
+* Establecemos algumas funcionalidades para a aplicação através de um brainstorm de ideas/funcionalidades da aplicação entre eu, o Prof Orientador Guilherme e a Aluna de Doutoramento Colaboradora Ana Carolina.
+* Estabelecemos que tipo de utilizadores irão utilizar a aplicação. 
+* Apresentação sobre o que é Educação Somática aplicada a M-learning.
