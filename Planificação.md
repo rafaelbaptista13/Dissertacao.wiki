@@ -17,6 +17,6 @@
 * Apresentação sobre o que é Educação Somática aplicada a M-learning.
 
 ## Semana 21/10/2022
-* Brainstorm de ideias/funcionalidades da aplicação entre eu, o Prof Orientador Guilherme, o Prof Sub-Orientador Ílidio, e a Aluna de Doutoramente Colaboradora Ana Carolina.
+* Brainstorm de ideias/funcionalidades da aplicação entre eu, o Prof Orientador Guilherme, o Prof Sub-Orientador Ilídio, e a Aluna de Doutoramente Colaboradora Ana Carolina.
 * Início de construção de Protótipo com as interfaces de algumas funcionalidades da aplicação.
 * Exploração da integração entre Kotlin e Firebase.
