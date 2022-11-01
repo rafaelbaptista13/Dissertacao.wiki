@@ -20,3 +20,6 @@
 * Brainstorm de ideias/funcionalidades da aplicação entre eu, o Prof Orientador Guilherme, o Prof Sub-Orientador Ilídio, e a Aluna de Doutoramente Colaboradora Ana Carolina.
 * Início de construção de Protótipo com as interfaces de algumas funcionalidades da aplicação.
 * Exploração da integração entre Kotlin e Firebase.
+
+## Semana 28/10/2022
+* Protótipo com interfaces de algumas funcionalidades da aplicação.
