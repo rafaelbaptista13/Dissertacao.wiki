@@ -23,3 +23,7 @@
 
 ## Semana 28/10/2022
 * Protótipo com interfaces de algumas funcionalidades da aplicação.
+
+## Semana 04/11/2022
+* Procura de artigos para o estado da arte na plataforma Scopus
+* Aperfeiçoamento do protótipo 
