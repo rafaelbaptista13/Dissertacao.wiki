@@ -1,3 +1,6 @@
+Desenvolvimento colaborativo de uma aplicação móvel de apoio ao ensino-aprendizagem de violino e viola d’arco sob os princípios da Educação Somática.
+A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadores da faixa infanto-juvenil para validar a possibilidade de aplicar os princípios da Educação Somática de forma remota.
+
 ## Semana 30/09/2022
 * Assinei o contrato com a proposta de dissertação "Computação móvel na aprendizagem de música: aplicação m-learning para a prática assistida de violino e viola d’arco"
 * Comecei a fazer um curso de Kotlin e Android Studio
