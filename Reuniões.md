@@ -23,3 +23,6 @@ Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Aluna A
 - A aplicação ter uma funcionalidade de perguntas para serem realizadas em sala de aula. (Tipo Kahoot)
 - A aplicação ter o jogo "A Cor do Som" que vai estar presente em todas as semanas para os alunos jogarem e a dificuldade do jogo vai aumentando: O aluno escolhe um conjunto de cores e depois cada cor tem uma nota músical associada. De seguida o aluno tem que tocar uma sequencia das cores. À medida que a dificuldade aumenta, o número de cores(e notas) aumenta. E talvez a velocidade.
 - Tarefas: Aperfeiçoar o protótipo face ao feedback.
+* Notas:
+    * Alterar o protótipo para criar/editar conteudos, desafios.
+    * Alterar a forma como validar um exercicio de aprovado/reprovado para uma forma menos direta/objetiva
