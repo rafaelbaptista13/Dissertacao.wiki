@@ -1,8 +1,8 @@
 ## Reunião 04/10/2022
 Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Aluna Ana Carolina
-Foi definido que irá ser utilizado User Centered Design para desenvolver a aplicação, sendo que a minha cliente vai ser a Aluna Ana Carolina.
-Foi definido que a ferramenta de prototipagem vai ser Figma.
-Foram discutidas ideias sobre algumas funcionalidades essenciais e add-on(consideradas extra) para a aplicação.
+- Foi definido que irá ser utilizado User Centered Design para desenvolver a aplicação, sendo que a minha cliente vai ser a Aluna Ana Carolina.
+- Foi definido que a ferramenta de prototipagem vai ser Figma.
+- Foram discutidas ideias sobre algumas funcionalidades essenciais e add-on(consideradas extra) para a aplicação.
 
 ## Reunião 11/10/2022
 Participantes: Professor António Guilherme, Aluna Ana Carolina
