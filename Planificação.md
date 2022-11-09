@@ -2,9 +2,9 @@ Desenvolvimento colaborativo de uma aplicação móvel de apoio ao ensino-aprend
 A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadores da faixa infanto-juvenil para validar a possibilidade de aplicar os princípios da Educação Somática de forma remota.
 
 ## Semana 30/09/2022
-* Assinei o contrato com a proposta de dissertação "Computação móvel na aprendizagem de música: aplicação m-learning para a prática assistida de violino e viola d’arco"
-* Comecei a fazer um curso de Kotlin e Android Studio
-* Li o artigo "Current State and Future Directions of Technologies for Music Instrument Pedagogy"
+* Assinei o contrato com a proposta de dissertação "Computação móvel na aprendizagem de música: aplicação m-learning para a prática assistida de violino e viola d’arco".
+* Comecei a fazer um curso de Kotlin e Android Studio.
+* Li o artigo "Current State and Future Directions of Technologies for Music Instrument Pedagogy".
 
 ## Semana 07/10/2022
 * Avancei no curso de kotlin.
@@ -28,5 +28,15 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
 * Protótipo com interfaces de algumas funcionalidades da aplicação.
 
 ## Semana 04/11/2022
-* Procura de artigos para o estado da arte na plataforma Scopus
-* Aperfeiçoamento do protótipo 
+* Procura de artigos para o estado da arte na plataforma Scopus.
+* Aperfeiçoamento do protótipo.
+* Escrita de personas e user stories.
+
+## Semana 11/11/2022
+* Leitura dos artigos:
+    * [The use of mobile internet platforms and applications in vocal training synergy of technological and pedagogical solutions](https://doi.org/10.1080/10494820.2021.1943456)
+    * [Mobile virtual reality for musical genre learning in primary education](https://doi.org/10.1016/j.compedu.2019.04.010)
+    * [Exploring a leaderboard alternative in a gamified mobile app for music learning](https://doi.org/10.33965/ml2019_201903l014)
+    * [Improving music practice with a mobile learning smartphone application](https://www.scopus.com/sourceid/21100874706)
+* Mudanças no prótotipo face ao feedback recebido na reunião de 8/11/2022.
+* Escrita de novas user stories.
