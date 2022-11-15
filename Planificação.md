@@ -40,3 +40,7 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
     * [Improving music practice with a mobile learning smartphone application](https://www.scopus.com/sourceid/21100874706)
 * Mudanças no prótotipo face ao feedback recebido na reunião de 8/11/2022.
 * Escrita de novas user stories.
+
+## Semana 18/11/2022
+* Leitura dos artigos:
+    * [Music learning in preschool with mobile devices](https://doi.org/10.1080/0144929X.2016.1198421)
