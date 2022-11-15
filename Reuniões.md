@@ -26,3 +26,6 @@ Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Aluna A
 * Notas:
     * Alterar o protótipo para criar/editar conteudos, desafios.
     * Alterar a forma como validar um exercicio de aprovado/reprovado para uma forma menos direta/objetiva
+
+## Reunião 15/11/2022
+Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Aluna Ana Carolina
