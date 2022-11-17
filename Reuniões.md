@@ -28,4 +28,12 @@ Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Aluna A
     * Alterar a forma como validar um exercicio de aprovado/reprovado para uma forma menos direta/objetiva
 
 ## Reunião 15/11/2022
-Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Aluna Ana Carolina
+Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Professora Clarissa, Aluna Ana Carolina
+- Demonstração do protótipo desenvolvido com as novas funcionalidades, receber feedback.
+- Ficou pendente uma reunião com o professor André Zúquete para entender o contrato assinado referente à proteção dos dados da aplicação.
+- Aspeto importante que deve estar presente na aplicação: Individualidade -> professor-aluno
+- No jogo "A Cor do Som" existir uma forma em que os alunos constroem músicas. Existir "barras" de cores por preencher pelos alunos, que traduzida iria construir uma música. Possível forma de implementar: MIDI
+- Tarefas: Aperfeiçoar o protótipo face ao feedback. Explorar o protocolo MIDI.
+* Notas:
+    * Existir uma forma de dar trofeus diferentes a diferentes alunos. O progresso de cada aluno é diferente e o que pode ser facil para um pode ser dificil para outro. A professora é que dá os prémios aos alunos consoante diferentes tarefas.
+    * Existir diferentes velocidades no jogo "A Cor do Som".
