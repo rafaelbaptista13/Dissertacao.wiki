@@ -44,3 +44,7 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
 ## Semana 18/11/2022
 * Leitura dos artigos:
     * [Music learning in preschool with mobile devices](https://doi.org/10.1080/0144929X.2016.1198421)
+    * [The Development and Evaluation of a Mobile App for Learning Violin Vibrato](https://www.scopus.com/inward/record.uri?eid=2-s2.0-85046443207&partnerID=40&md5=05514f206e689e9652bdfd73a516311d)
+    * [Musical instruments simulation on mobile platform](https://www.scopus.com/inward/record.uri?eid=2-s2.0-85046055207&doi=10.2352%2fISSN.2470-1173.2016.7MOBMU-300&partnerID=40&md5=1c8ef15a74395bee62f61a06d931fd81)
+    * [Pitch Paradise: A Mobile Game as an Educational Tool for Music](https://www.scopus.com/inward/record.uri?eid=2-s2.0-84896273049&partnerID=40&md5=82e84389c4a6caca84f7f31095f4aedb)
+* Mudanças no protótipo face ao feedback recebido na reunião 15/11/2022
