@@ -48,3 +48,6 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
     * [Musical instruments simulation on mobile platform](https://www.scopus.com/inward/record.uri?eid=2-s2.0-85046055207&doi=10.2352%2fISSN.2470-1173.2016.7MOBMU-300&partnerID=40&md5=1c8ef15a74395bee62f61a06d931fd81)
     * [Pitch Paradise: A Mobile Game as an Educational Tool for Music](https://www.scopus.com/inward/record.uri?eid=2-s2.0-84896273049&partnerID=40&md5=82e84389c4a6caca84f7f31095f4aedb)
 * Mudanças no protótipo face ao feedback recebido na reunião 15/11/2022
+
+## Semana 25/11/2022
+* Exploração do protocolo MIDI, e criação de um exemplo para produzir notas músicais em java.
