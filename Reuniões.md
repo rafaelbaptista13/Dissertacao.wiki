@@ -37,3 +37,13 @@ Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Profess
 * Notas:
     * Existir uma forma de dar trofeus diferentes a diferentes alunos. O progresso de cada aluno é diferente e o que pode ser facil para um pode ser dificil para outro. A professora é que dá os prémios aos alunos consoante diferentes tarefas.
     * Existir diferentes velocidades no jogo "A Cor do Som".
+
+## Reunião 22/11/2022
+Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Professora André Zúquete
+- Foram abordadas as medidas de implementação que tinham que ser tomadas para corresponder ao que foi acordado entre o professor António Guilherme e a Universidade de Aveiro relativo ao RGPD. Pelo que "os dados pessoais que venham a ser recolhidos no decorrer da investigação serão anonimizados e tratados de forma confidencial, encriptados e armazenados em nuvem (OneDrive UA) e/ou base de dados da UA (ARCA) numa pasta protegida por senha e com acesso controlado, respeitando o Regulamento Geral de Protecção de Dados (RGPD)"
+- Relativamente à arquitetura ficou definido que:
+    - Os vídeos são guardados na cloud cifrados.
+    - Os dados dos alunos, premios, aulas, exercicios, etc, são guardados numa base de dados dentro do universo da UA (numa máquina virtual) não cifrados. A máquina virtual tem que ter um numero restrito de utilizadores.
+    - A API com que a aplicação móvel irá comunicar vai fornecer um conjunto de queries específicas com o objetivo de proteger e minimizar a exposição dos dados.
+    - A API para retornar os vídeos para a aplicação movél, vai obter o vídeo cifrado da cloud, e vai descodificá-lo.
+    - Os vídeos que estão guardados na cloud são cifrados com chaves que estão guardados na Base de Dados presente na máquina virtual da UA. Uma chave diferente para cada vídeo.
