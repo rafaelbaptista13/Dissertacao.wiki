@@ -52,6 +52,7 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
 ## Semana 25/11/2022
 * Exploração do protocolo MIDI, e criação de um exemplo para produzir notas músicais em java.
 * Construção do diagrama de arquitetura e de deployment baseado no que foi discutido na reunião de 22/11/2022, e documentação referente aos mesmos.
+* Definição de medidas para proteger os dados da aplicação consoante o que foi discutido na reunião de 22/11/2022.
 * Importei todo o trabalho de literatura que realizei previamente para o Mendeley Reference Manager.
 
 ## Semana 02/12/2022
