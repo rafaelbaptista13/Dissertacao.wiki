@@ -58,3 +58,4 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
 ## Semana 02/12/2022
 * Leitura dos artigos:
     * [Mobile technology, learning, and achievement: Advances in understanding and measuring the role of mobile technology in education](https://doi.org/10.1016/j.cedpsych.2019.101827)
+    * [Podcasts e uso de dispositivos móveis no contexto do ensino de música no 2º ciclo](https://ria.ua.pt/handle/10773/1403)
