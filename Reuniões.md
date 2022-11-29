@@ -47,3 +47,15 @@ Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Profess
     * A API com que a aplicação móvel irá comunicar vai fornecer um conjunto de queries específicas com o objetivo de proteger e minimizar a exposição dos dados.
     * A API para retornar os vídeos para a aplicação movél, vai obter o vídeo cifrado da cloud, e vai descodificá-lo.
     * Os vídeos que estão guardados na cloud são cifrados com chaves que estão guardados na Base de Dados presente na máquina virtual da UA. Uma chave diferente para cada vídeo.
+
+## Reunião 29/11/2022
+Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Professora Clarissa, Aluna Ana Carolina
+- Demonstração do protótipo desenvolvido com as novas funcionalidades, receber feedback.
+- Nomenclaturas dos troféus ser diferente, uma vez que a palavra "troféus" é associada a competitividade o que não é desejado.
+- No jogo A Cor do Som, na versao de contruir melodias, associar a altura do retangulo, à corda especifica.
+- O professor conseguir ver os vídeos todos pendentes de revisão, num unico sitio.
+- O professor conseguir guardar notas de cada aluno para cada semana.
+- A aplicação deve suportar vários professores com várias turmas.
+- Tarefas: Aperfeiçoar o protótipo face ao feedback.
+* Notas:
+    * Avaliar se a parte do professor pode ser uma aplicação Web e não uma aplicação mobile, para facilitar a visualização do progresso dos alunos.
