@@ -68,3 +68,4 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
 * Leitura dos artigos:
 * Começo da escrita e estrutura do documento de dissertação.
 * Criação de um protótipo para a web (computador) para o perfil de professor com as principais funcionalidades da aplicação.
+* Mudanças no protótipo face ao feedback recebido na reunião 16/12/2022
