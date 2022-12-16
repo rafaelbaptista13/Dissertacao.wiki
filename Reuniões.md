@@ -59,3 +59,14 @@ Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Profess
 - Tarefas: Aperfeiçoar o protótipo face ao feedback.
 * Notas:
     * Avaliar se a parte do professor pode ser uma aplicação Web e não uma aplicação mobile, para facilitar a visualização do progresso dos alunos.
+
+## Reunião 16/12/2022
+Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Aluna Ana Carolina
+- Demonstração do protótipo desenvolvido com as novas funcionalidades, receber feedback.
+- O professor obter notificações de quando os seus alunos submetem vídeos. Os alunos terem notificações de quando existem novos conteúdos.
+- Existir uma página na aplicação para gerir os materiais de apoio - vídeos que são diferentes dos vídeos referentes as aulas.
+- A funcionalidade Click pode não ser prioritária uma vez que existem soluções já implementadas para esse efeito.
+- Tarefas: 
+    - Implementar uma versão simples do jogo A Cor do Som com as novas funcionalidades estabelecidas.
+    - Retirar a escolha de genero musical uma vez que não é considerado relevante para o estudo.
+    - Juntar os desafios semanais, e jogo do movimento nos conteúdos semanais como sendo exercícios simplesmente com um título diferente.
