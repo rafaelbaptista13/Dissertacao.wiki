@@ -60,3 +60,10 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
     * [Mobile technology, learning, and achievement: Advances in understanding and measuring the role of mobile technology in education](https://doi.org/10.1016/j.cedpsych.2019.101827)
     * [Podcasts e uso de dispositivos móveis no contexto do ensino de música no 2º ciclo](https://ria.ua.pt/handle/10773/1403)
 * Mudanças no protótipo face ao feedback recebido na reunião 29/11/2022
+
+## Semana 09/12/2022
+* Não foi realizado trabalho referente à dissertação.
+
+## Semana 16/12/2022
+* Leitura dos artigos:
+* Criação de um protótipo para a web (computador) para o perfil de professor com as principais funcionalidades da aplicação.
