@@ -70,3 +70,4 @@ Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Aluna A
     - Implementar uma versão simples do jogo A Cor do Som com as novas funcionalidades estabelecidas.
     - Retirar a escolha de genero musical uma vez que não é considerado relevante para o estudo.
     - Juntar os desafios semanais, e jogo do movimento nos conteúdos semanais como sendo exercícios simplesmente com um título diferente.
+    - Criação de um questionário final que deve existir para todas as semanas.
