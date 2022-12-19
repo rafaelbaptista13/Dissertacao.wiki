@@ -66,6 +66,10 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
 
 ## Semana 16/12/2022
 * Leitura dos artigos:
+    * [The use of mobile learning in PK-12 education: A systematic review](https://doi.org/10.1016/J.COMPEDU.2017.03.013)
+    * [The role and significance of masterclasses in creative learning](https://doi.org/10.1093/ACPROF:OSO/9780199346677.003.0005)
+    * [Variability of Practice and Knowledge of Results as Factors in Learning to Sing in Tune on JSTOR](https://www.jstor.org/stable/40317960)
+* Análise de soluções existentes de aplicações móveis para aprendizagem de violino ou viola d'arco.
 * Começo da escrita e estrutura do documento de dissertação.
 * Criação de um protótipo para a web (computador) para o perfil de professor com as principais funcionalidades da aplicação.
 * Mudanças no protótipo face ao feedback recebido na reunião 16/12/2022
