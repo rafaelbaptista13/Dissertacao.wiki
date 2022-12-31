@@ -76,3 +76,16 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
 
 ## Semana 23/12/2022
 * Definição do índice do documento de Dissertação.
+* Aperfeiçoamento do protótipo através da troca de emails com a colaboradora.
+
+## Semana 31/12/2022
+* Começo no desenvolvimento da componente da aplicação móvel, servidor da API, e aplicação web. 
+* Aplicação móvel:
+    * Menu de navegação entre páginas;
+    * Ligação à API para recolher as semanas de conteúdos, e apresentação da informação numa lista com recyclerview.
+* Servidor API:
+    * Criação de dois endpoints: um para criar uma semana de conteudos, e outro para obter as semanas de conteudos (foram apenas criados para realizar a ligação da app movel è API, vao ser alterados).
+* Aplicação web:
+    * Menu de navegação entre páginas; 
+* Aperfeiçoamento do protótipo através da troca de emails com a colaboradora.
+* Continuação da escrita do documento de dissertação. Nomeadamente a Introdução, e Estado da Arte.
