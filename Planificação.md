@@ -89,3 +89,7 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
     * Menu de navegação entre páginas; 
 * Aperfeiçoamento do protótipo através da troca de emails com a colaboradora.
 * Continuação da escrita do documento de dissertação. Nomeadamente a Introdução, e Estado da Arte.
+
+## Semana 06/01/2023
+* Continuação da escrita do documento de dissertação. Nomeadamente Estado da Arte.
+* Aperfeiçoamento do protótipo através da troca de emails com a colaboradora.
