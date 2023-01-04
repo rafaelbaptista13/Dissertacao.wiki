@@ -92,4 +92,4 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
 
 ## Semana 06/01/2023
 * Continuação da escrita do documento de dissertação. Nomeadamente Estado da Arte.
-* Aperfeiçoamento do protótipo através da troca de emails com a colaboradora.
+* Aperfeiçoamento do protótipo através da troca de emails com a colaboradora e com o que foi discutido na reunião de 03/01/2023.
