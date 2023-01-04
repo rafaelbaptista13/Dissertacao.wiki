@@ -71,3 +71,13 @@ Participantes: Professor António Guilherme, Professor Ilídio Oliveira, Aluna A
     - Retirar a escolha de genero musical uma vez que não é considerado relevante para o estudo.
     - Juntar os desafios semanais, e jogo do movimento nos conteúdos semanais como sendo exercícios simplesmente com um título diferente.
     - Criação de um questionário final que deve existir para todas as semanas.
+
+## Reunião 03/01/2023
+Participantes: Professor António Guilherme, Aluna Ana Carolina, Professora Clarissa
+- Demonstração do protótipo desenvolvido com as novas funcionalidades, receber feedback.
+- Os alunos conseguirem escolher um avatar para o seu perfil.
+- Existir uma nova variante do jogo A Cor do Som onde os alunos têm que adivinhar as notas de uma melodia corretamente.
+- Tarefas: 
+    - Continuar com a implementação.
+    - Adicionar um mecanismo para os alunos escolherem avatares.
+    - Criar um documento com os requisitos do jogo A Cor do Som, e tentar construir uma solução que suporte todos esse requisitos (prototipo).
