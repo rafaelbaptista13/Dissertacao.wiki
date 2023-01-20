@@ -81,3 +81,10 @@ Participantes: Professor António Guilherme, Aluna Ana Carolina, Professora Clar
     - Continuar com a implementação.
     - Adicionar um mecanismo para os alunos escolherem avatares.
     - Criar um documento com os requisitos do jogo A Cor do Som, e tentar construir uma solução que suporte todos esse requisitos (prototipo).
+
+## Reunião 17/01/2023
+Participantes: Professor António Guilherme, Professor Ilídio Oliveira (online), Aluna Ana Carolina
+- Demonstração do protótipo desenvolvido com as novas funcionalidades, receber feedback. Especial foco no jogo A Cor do Som.
+- Tarefas: 
+    - Permitir que os alunos escolham qualquer tipo de avatar e não apenas por género.
+    - Avançar na implementação.
