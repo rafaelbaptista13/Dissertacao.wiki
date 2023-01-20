@@ -94,3 +94,11 @@ A aplicação será utilizada num estudo de doutoramento do DeCA com utilizadore
 * Continuação da escrita do documento de dissertação. Nomeadamente Estado da Arte e Metodologia e plano de trabalho.
 * Aperfeiçoamento do protótipo através da troca de emails com a colaboradora e com o que foi discutido na reunião de 03/01/2023.
 * Definição dos requisitos do jogo A Cor do Som. Criação de um documento com os três modos explicados, com o respetivo proposito.
+
+## Semana 13/01/2023
+* Continuação da escrita do documento de dissertação. Nomeadamente Estado da Arte e Metodologia e plano de trabalho.
+* Aperfeiçoamento do protótipo através de uma reunião com a colaboradora e com o que foi discutido na reunião de 03/01/2023.
+* Requisitos do Jogo A Cor do Som estabelecidos.
+
+## Semana 20/01/2023
+* Finalização e entrega do documento de dissertação (pré-dissertação).
